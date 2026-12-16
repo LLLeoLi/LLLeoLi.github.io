@@ -19,7 +19,7 @@ redirect_from:
 
 I am a third-year master student at the School of AI, Beihang University (BUAA), supervised by Prof. [Lei Sha](https://shalei120.github.io/.). I was honored to be advised  by [Jing Shao](https://amandajshao.github.io/), and [Junxian He](https://jxhe.github.io/).
 
-My previous research focused on the AI safety alignment and long-horizon agentic RL, and I am now seeking a PhD position for 2027 Fall.
+My previous research focused on the AI safety alignment and long-horizon agentic RL.
 
 # 🔥 News
 - *2026.08*: &nbsp;🎉🎉 SafeSteer is accepted by EMNLP 2026 and selected as Oral Presentation.
