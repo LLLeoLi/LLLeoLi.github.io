@@ -30,21 +30,7 @@ My previous research focused on the AI safety alignment and long-horizon agentic
 - *2025.03*: &nbsp;🎉🎉 Two papers (ActorBreaker and VLSBench) are accepted by ACL 2025 and ActorBreaker is selected as Outstanding Paper.
 - *2024.09*: &nbsp;🎉🎉 ASETF is accepted by EMNLP 2024 and selected as Oral Presentation.
 
-# 📝 Publications 
-
-<div class='paper-box'>
-  <div class='paper-box-text' markdown="1">
-
-  <div class="badge">Under Review</div>
-
-  [Mine Odyssey: Benchmarking Spatial Agentic Intelligence in the Wild](https://arxiv.org/abs/2610.11328)
-
-  Yuxuan Cao\*, Junlong Li\*, **Hao Li**, Junxian He
-
-  <span class="paper-tldr">**TL;DR:** Mine Odyssey evaluates agentic spatial intelligence with 180 navigation tasks across Minecraft reconstructions of 30 real-world locations, testing agents' ability to explore unfamiliar environments, visit ordered waypoints, and recover from navigation errors.</span>
-
-  </div>
-</div>
+# 📝 Selected Publications 
 
 <div class='paper-box'>
   <div class='paper-box-text' markdown="1">
@@ -75,36 +61,6 @@ My previous research focused on the AI safety alignment and long-horizon agentic
   </div>
 </div>
 
-<div class='paper-box'>
-  <div class='paper-box-text' markdown="1">
-
-  <div class="badge">ACL 2026 Findings</div>
-
-  [Be Your Own Red Teamer: Safety Alignment via Self-Play and Reflective Experience Replay](https://arxiv.org/abs/2601.10589)
-  
-  Hao Wang, Yanting Wang, **Hao Li**, Rui Li, Lei Sha
-
-  <span class="paper-tldr">**TL;DR:** Safety Self-Play (SSP) lets one model be both attacker and defender in a single RL loop, with UCB-sampled reflective experience replay over low-reward failures, so defenses keep evolving instead of overfitting static adversarial datasets.</span>
-
-  <!-- [**Code**](#) <strong><span class='show_paper_citations' data='fan-etal-2025-metaflowllm'></span></strong>   -->
-  </div>
-</div>
-
-
-<div class='paper-box'>
-  <div class='paper-box-text' markdown="1">
-
-  <div class="badge">CVPR 2026</div>
-
-  [Beyond Multiple Choice: Verifiable OpenQA for Robust Vision-Language RFT](https://arxiv.org/abs/2511.17405)
-
-  Yesheng Liu, **Hao Li**, Haiyu Xu, Baoqi Pei, Jiahao Wang, Mingxuan Zhao, Jingshu Zheng, Zheqi He, JG Yao, Bowen Qin, Xi Yang, Jiajun Zhang
-
-  <span class="paper-tldr">**TL;DR:** Multiple-choice options leak exploitable signals that inflate scores and reward guessing during RFT; ReVeL rewrites them into open-form yet still verifiable questions, improving OpenQA accuracy by ~6 points and exposing up to 20 points of MCQA score inflation.</span>
-
-  <!-- [**Code**](#) <strong><span class='show_paper_citations' data='fan-etal-2025-metaflowllm'></span></strong>   -->
-  </div>
-</div>
 
 <div class='paper-box'>
   <div class='paper-box-text' markdown="1">
@@ -121,20 +77,6 @@ My previous research focused on the AI safety alignment and long-horizon agentic
   </div>
 </div>
 
-<div class='paper-box'>
-  <div class='paper-box-text' markdown="1">
-
-  <div class="badge">EMNLP 2025 Oral</div>
-
-  [DiffusionAttacker: Diffusion-Driven Prompt Manipulation for LLM Jailbreak](https://arxiv.org/abs/2412.17522)
-
-  Hao Wang, **Hao Li**, Junda Zhu, Xinyuan Wang, Chengwei Pan, Minlie Huang, Lei Sha
-
-  <span class="paper-tldr">**TL;DR:** A seq2seq text diffusion model rewrites harmful prompts end-to-end, steered by an attack loss and Gumbel-Softmax differentiable sampling, which frees the attack from suffix templates and iterative token search while beating prior methods on success rate, fluency, and diversity.</span>
-
-  <!-- [**Code**](#) <strong><span class='show_paper_citations' data='fan-etal-2025-metaflowllm'></span></strong>   -->
-  </div>
-</div>
 
 <div class='paper-box'>
   <div class='paper-box-text' markdown="1">
@@ -151,21 +93,6 @@ My previous research focused on the AI safety alignment and long-horizon agentic
   </div>
 </div>
 
-
-<div class='paper-box'>
-  <div class='paper-box-text' markdown="1">
-
-  <div class="badge">ACL 2025</div>
-
-  [VLSBench: Unveiling Visual Leakage in Multimodal Safety](https://arxiv.org/abs/2411.19939)
-
-  Xuhao Hu, Dongrui Liu, **Hao Li**, Xuanjing Huang, Jing Shao
-
-  <span class="paper-tldr">**TL;DR:** Existing multimodal safety benchmarks leak the image's risky content into the text query, so models can refuse from text alone; the leakage-free VLSBench (2.2k pairs) restores reliable cross-modal evaluation and challenges LLaVA, Qwen2-VL, and GPT-4o alike.</span>
-
-  <!-- [**Code**](#) <strong><span class='show_paper_citations' data='fan-etal-2025-metaflowllm'></span></strong>   -->
-  </div>
-</div>
 
 <div class='paper-box'>
   <div class='paper-box-text' markdown="1">
