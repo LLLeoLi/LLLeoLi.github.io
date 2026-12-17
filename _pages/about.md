@@ -22,6 +22,7 @@ I am a third-year master student at the School of AI, Beihang University (BUAA),
 My previous research focused on the AI safety alignment and long-horizon agentic RL.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 ProgAgent is accepted by ICLR 2027.
 - *2026.08*: &nbsp;🎉🎉 SafeSteer is accepted by EMNLP 2026 and selected as Oral Presentation.
 - *2026.04*: &nbsp;🎉🎉 SSP is accepted by ACL 2026 Findings. 
 - *2026.02*: &nbsp;🎉🎉 ReVeL is accepted by CVPR 2026. 
@@ -36,11 +37,11 @@ My previous research focused on the AI safety alignment and long-horizon agentic
 
   <div class="badge">Under Review</div>
 
-  [ProgAgent: Learning Tool Orchestration through Programmatic Training](https://arxiv.org/abs/2610.14774)
+  [Mine Odyssey: Benchmarking Spatial Agentic Intelligence in the Wild](https://arxiv.org/abs/2610.11328)
 
-  **Hao Li**\*, Keqing He, Longtao Zheng, Junlong Li, Weihao Zeng, Qian Liu, Yuzhen Huang\*
+  Yuxuan Cao\*, Junlong Li\*, **Hao Li**, Junxian He
 
-  <span class="paper-tldr">**TL;DR:** ProgAgent trains agents to orchestrate tools through executable code, keeping intermediate results in runtime variables to limit context growth; a full training stack built on verifiable tasks improves long-horizon tool use, with gains that transfer across tool-calling interfaces.</span>
+  <span class="paper-tldr">**TL;DR:** Mine Odyssey evaluates agentic spatial intelligence with 180 navigation tasks across Minecraft reconstructions of 30 real-world locations, testing agents' ability to explore unfamiliar environments, visit ordered waypoints, and recover from navigation errors.</span>
 
   </div>
 </div>
@@ -48,13 +49,13 @@ My previous research focused on the AI safety alignment and long-horizon agentic
 <div class='paper-box'>
   <div class='paper-box-text' markdown="1">
 
-  <div class="badge">Under Review</div>
+  <div class="badge">ICLR 2027</div>
 
-  [Mine Odyssey: Benchmarking Spatial Agentic Intelligence in the Wild](https://arxiv.org/abs/2610.11328)
+  [ProgAgent: Learning Tool Orchestration through Programmatic Training](https://arxiv.org/abs/2610.14774)
 
-  Yuxuan Cao\*, Junlong Li\*, **Hao Li**, Junxian He
+  **Hao Li**\*, Keqing He, Longtao Zheng, Junlong Li, Weihao Zeng, Qian Liu, Yuzhen Huang\*
 
-  <span class="paper-tldr">**TL;DR:** Mine Odyssey evaluates agentic spatial intelligence with 180 navigation tasks across Minecraft reconstructions of 30 real-world locations, testing agents' ability to explore unfamiliar environments, visit ordered waypoints, and recover from navigation errors.</span>
+  <span class="paper-tldr">**TL;DR:** ProgAgent trains agents to orchestrate tools through executable code, keeping intermediate results in runtime variables to limit context growth; a full training stack built on verifiable tasks improves long-horizon tool use, with gains that transfer across tool-calling interfaces.</span>
 
   </div>
 </div>
@@ -181,18 +182,13 @@ My previous research focused on the AI safety alignment and long-horizon agentic
   </div>
 </div>
 
-# 📝 Reports
-
-- [AISafetyLab: A Comprehensive Framework for AI Safety Evaluation and Improvement](https://arxiv.org/abs/2502.16776), CoAI & Lesca Group
-
-- [SafeWork-R1: Coevolving Safety and Intelligence under the AI-45 Law](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=iZcvrH8AAAAJ&citation_for_view=iZcvrH8AAAAJ:Y0pCki6q_DkC), Shanghai AI Lab
-
 # 📖 Educations
 - *2024.09 - present*, Master, Beihang University, Beijing.
 - *2020.09 - 2024.06*, Bachelor, Beihang University, Beijing.
 
 
 # 🎖 Selected  Honors and Awards
+- *2026*, Shenyuan Medal from Beihang University.
 - *2025*, National Scholarship in China.
 - *2023*, Special Prize (Top 1) in "Challenge Cup" Competition of Science Achievement in China.
 
