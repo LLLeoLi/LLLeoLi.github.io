@@ -32,6 +32,8 @@ My previous research focused on the AI safety alignment and long-horizon agentic
 
 # 📝 Selected Publications 
 
+(* indicates equal contribution. A full list is on [Google Scholar](https://scholar.google.com/citations?user=iZcvrH8AAAAJ).)
+
 <div class='paper-box'>
   <div class='paper-box-text' markdown="1">
 
